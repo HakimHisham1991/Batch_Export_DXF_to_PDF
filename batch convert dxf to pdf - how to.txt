@@ -1,0 +1,1 @@
+"C:\Users\Public\Documents\edrawings-api\Batch_Export_DXF_to_PDF\BatchExportPdf\bin\Debug\ExportPdf.exe" "C:\temp\HAIMER_DXF" "*.dxf" "C:\temp\HAIMER_DXF"
